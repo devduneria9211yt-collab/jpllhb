@@ -1,0 +1,16 @@
+{
+  "name": "bedwars-bot",
+  "version": "1.0.0",
+  "description": "Mineflayer bot for Pika Network",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.2.1",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "mineflayer": "^4.11.1",
+    "socks": "^2.8.7"
+  }
+}
